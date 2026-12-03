@@ -1,0 +1,14 @@
+stages:
+  - test
+
+shellcheck:
+  stage: test
+  image: koalaman/shellcheck-alpine:stable
+  script:
+    - shellcheck new-session.sh tests/*.sh
+
+test:
+  stage: test
+  image: bash:5
+  script:
+    - bash tests/new-session.test.sh
