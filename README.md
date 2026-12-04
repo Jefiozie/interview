@@ -4,6 +4,12 @@ A way to interview developer candidates with AI-assisted design and implementati
 
 ## Before you start
 
+# install skills
+```bash 
+ npx skills@latest add mattpocock/skills
+
+```
+
 - The Copilot CLI skills `grill-with-docs`, `implement` and `code-review` must be installed.
 - `EXERCISE.md` contains a public example: a meeting-room booking service with asynchronous behavior. The default stack is TypeScript with Vitest, but the candidate may switch.
 - The example and its topic list are public. Adapt or replace them if your interview requires an undisclosed exercise.
